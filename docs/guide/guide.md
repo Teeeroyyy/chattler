@@ -285,7 +285,9 @@ Click any **username** (or an `@mention`) to open their card.
 ### Who gets the tools
 Lead moderators count as moderators everywhere in Chattler, so the mod tools, Staff history and mod chat all work the same for them.
 
-Moderator tools appear **only in channels where you're a moderator or the broadcaster**. In any other channel you see no mod buttons at all. Messages from other moderators and the broadcaster never get mod buttons (Twitch doesn't allow actioning them).
+Moderator tools appear **only in channels where you're a moderator or the broadcaster**. In any other channel you see no mod buttons at all.
+
+Messages from **other moderators and the broadcaster** never get mod buttons, and a small shield sits where the buttons would be to say why. This is Twitch's rule, not Chattler's: their API refuses a moderator's delete with *"You may not delete another moderator's messages"*, and the same goes for the broadcaster. Their messages become deletable (for 6 hours, as with anyone) once they're no longer a moderator of the channel.
 
 ### Quick buttons on every message
 Each line starts with a small, fixed column of buttons, so they never move under your mouse:
