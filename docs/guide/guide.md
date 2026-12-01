@@ -183,6 +183,7 @@ Settings → **Appearance**: theme (eight of them, Daylight through Midnight), t
 - **First-time chatters** get a green bar and a label.
 - **Sub, resub, gift and raid notices** and **announcements** appear as highlighted cards.
 - **Deleted messages and timed-out users** are greyed out and struck through (or hidden - see Settings).
+- **Who deleted it** is shown after the struck-through text (*deleted by Ottertail*), and the name opens their user card. Twitch's own notice doesn't say who, so this comes from the moderation feed - which means it appears in channels you moderate, and only for single deleted messages. When a timeout or ban sweeps someone's lines away, the "was timed out by …" line below says who.
 - **Links** are clickable and open in your browser.
 - **Hover actions** on any message: Reply, Mention, Copy.
 
